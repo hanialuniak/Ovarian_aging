@@ -1,0 +1,55 @@
+cell_type,gene,n_young,n_old,log2_old_minus_young,matches_prediction,p_donor_level,complete_separation
+ALL NUCLEI (whole tissue),PRDX2,4,4,0.0,False,1.0,False
+ALL NUCLEI (whole tissue),GSR,4,4,-0.117,True,0.343,False
+ALL NUCLEI (whole tissue),TXNIP,4,4,-0.31,True,0.886,False
+ALL NUCLEI (whole tissue),IDH1,4,4,0.032,False,0.686,False
+ALL NUCLEI (whole tissue),PRDX4,4,4,-0.07,True,1.0,False
+ALL NUCLEI (whole tissue),NDUFB10,4,4,-0.237,True,0.2,False
+endothelial,PRDX2,4,4,0.0,False,1.0,False
+endothelial,GSR,4,4,-0.044,True,0.486,False
+endothelial,TXNIP,4,4,0.009,False,1.0,False
+endothelial,IDH1,4,4,0.029,False,1.0,False
+endothelial,PRDX4,4,4,-0.114,True,0.886,False
+endothelial,NDUFB10,4,4,-0.164,True,0.2,False
+epithelial,PRDX2,4,4,0.0,False,1.0,False
+epithelial,GSR,4,4,0.171,False,0.486,False
+epithelial,TXNIP,4,4,-0.774,True,0.2,False
+epithelial,IDH1,4,4,-0.02,True,0.886,False
+epithelial,PRDX4,4,4,0.085,False,0.486,False
+epithelial,NDUFB10,4,4,-0.248,True,0.384,False
+granulosa,PRDX2,4,4,0.0,False,1.0,False
+granulosa,GSR,4,4,-0.47,True,0.114,False
+granulosa,TXNIP,4,4,0.396,False,0.343,False
+granulosa,IDH1,4,4,-0.185,True,0.486,False
+granulosa,PRDX4,4,4,-0.059,True,0.2,False
+granulosa,NDUFB10,4,4,-0.209,True,0.2,False
+immune,PRDX2,4,4,0.0,False,1.0,False
+immune,GSR,4,4,0.277,False,0.057,False
+immune,TXNIP,4,4,-0.165,True,0.486,False
+immune,IDH1,4,4,-0.254,True,0.486,False
+immune,PRDX4,4,4,0.017,False,1.0,False
+immune,NDUFB10,4,4,-0.363,True,0.029,True
+lymphatic,PRDX2,4,3,0.0,False,1.0,False
+lymphatic,GSR,4,3,-0.208,True,0.229,False
+lymphatic,TXNIP,4,3,0.412,False,0.629,False
+lymphatic,IDH1,4,3,-0.171,True,0.114,False
+lymphatic,PRDX4,4,3,-0.054,True,0.629,False
+lymphatic,NDUFB10,4,3,-0.063,True,0.857,False
+smooth_muscle,PRDX2,4,4,0.0,False,1.0,False
+smooth_muscle,GSR,4,4,-0.041,True,0.886,False
+smooth_muscle,TXNIP,4,4,-0.493,True,0.486,False
+smooth_muscle,IDH1,4,4,-0.039,True,0.686,False
+smooth_muscle,PRDX4,4,4,0.047,False,1.0,False
+smooth_muscle,NDUFB10,4,4,-0.266,True,0.114,False
+stroma,PRDX2,4,4,0.0,False,1.0,False
+stroma,GSR,4,4,-0.096,True,0.343,False
+stroma,TXNIP,4,4,-0.309,True,1.0,False
+stroma,IDH1,4,4,0.078,False,0.343,False
+stroma,PRDX4,4,4,-0.082,True,0.886,False
+stroma,NDUFB10,4,4,-0.256,True,0.2,False
+theca,PRDX2,3,3,0.0,False,1.0,False
+theca,GSR,3,3,0.147,False,0.2,False
+theca,TXNIP,3,3,-0.093,True,1.0,False
+theca,IDH1,3,3,-0.21,True,0.4,False
+theca,PRDX4,3,3,-0.254,True,0.077,True
+theca,NDUFB10,3,3,-0.141,True,0.4,False

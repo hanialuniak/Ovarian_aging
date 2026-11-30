@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+h5py
+gseapy  # only for the pathway cell in notebook 02

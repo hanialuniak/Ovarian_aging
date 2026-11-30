@@ -1,0 +1,8 @@
+cell_type,n_donors,genes_matching,genes_tested,binomial_p,primary_cell_type
+endothelial,4,5,15,0.940765380859375,False
+epithelial,3,8,15,0.4999999999999999,False
+granulosa,3,6,15,0.84912109375,True
+immune,4,7,15,0.696380615234375,False
+smooth_muscle,4,10,15,0.15087890624999997,False
+stroma,4,8,15,0.4999999999999999,True
+theca,4,8,15,0.4999999999999999,False
